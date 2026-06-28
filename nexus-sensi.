@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS SENSI</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#170022,#36005e,#6d00c9);
+color:white;
+display:flex;
+justify-content:center;
+padding:30px;
+}
+
+.container{
+width:100%;
+max-width:700px;
+background:#24003f;
+border-radius:20px;
+padding:25px;
+box-shadow:0 0 30px #8a2be2;
+}
+
+h1{
+text-align:center;
+font-size:38px;
+color:#c86cff;
+margin-bottom:10px;
+}
+
+.sub{
+text-align:center;
+margin-bottom:25px;
+opacity:.9;
+}
+
+label{
+display:block;
+margin-top:18px;
+margin-bottom:8px;
+font-weight:bold;
+}
+
+select{
+width:100%;
+padding:14px;
+border:none;
+border-radius:12px;
+background:#4b0082;
+color:white;
+font-size:16px;
+}
+
+button{
+width:100%;
+margin-top:25px;
+padding:16px;
+font-size:20px;
+font-weight:bold;
+border:none;
+border-radius:14px;
+background:#b000ff;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#d94cff;
+transform:scale(1.03);
+}
+
+.card{
+margin-top:30px;
+background:#35005f;
+padding:20px;
+border-radius:16px;
+display:none;
+}
+
+.item{
+background:#56009e;
+padding:12px;
+margin-top:10px;
+border-radius:10px;
+font-size:18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>NEXUS SENSI</h1>
+
+<p class="sub">
+Gerador Profissional de Sensibilidade para Free Fire
+</p>
+
+<label>Escolha seu celular</label>
+
+<select id="celular">
+
+<option>Samsung A15</option>
+<option>Samsung A14</option>
+<option>Samsung A54</option>
+<option>Samsung A34</option>
+<option>Samsung S23</option>
+<option>Samsung S24</option>
+
+<option>Moto G35</option>
+<option>Moto G84</option>
+<option>Moto G54</option>
+<option>Moto G73</option>
+
+<option>Redmi Note 12</option>
+<option>Redmi Note 13</option>
+<option>Redmi Note 14</option>
+
+<option>POCO X6</option>
+<option>POCO X7</option>
+
+<option>iPhone 11</option>
+<option>iPhone 12</option>
+<option>iPhone 13</option>
+<option>iPhone 14</option>
+<option>iPhone 15</option>
+<option>iPhone 16</option>
+
+<option>Outro Android</option>
+
+</select>
+
+<button onclick="gerar()">
+GERAR SENSI
+</button>
+
+<div class="card" id="resultado">
+
+<h2>Sensibilidade Gerada</h2>
+
+<div class="item" id="geral"></div>
+<div class="item" id="red"></div>
+<div class="item" id="mira2x"></div>
+<div class="item" id="mira4x"></div>
+<div class="item" id="awm"></div>
+<div class="item" id="dpi"></div>
+<div class="item" id="botao"></div>
+<div class="item" id="precisao"></div>
+
+</div>
+
+</div>
+
+<script>
+
+function aleatorio(min,max){
+return Math.floor(Math.random()*(max-min+1))+min;
+}
+
+function gerar(){
+
+document.getElementById("resultado").style.display="block";
+
+document.getElementById("geral").innerHTML="🎯 Geral: "+aleatorio(170,200);
+
+document.getElementById("red").innerHTML="🔴 Ponto Vermelho: "+aleatorio(170,200);
+
+document.getElementById("mira2x").innerHTML="🔭 Mira 2X: "+aleatorio(140,190);
+
+document.getElementById("mira4x").innerHTML="🎯 Mira 4X: "+aleatorio(120,180);
+
+document.getElementById("awm").innerHTML="💥 AWM: "+aleatorio(20,80);
+
+document.getElementById("dpi").innerHTML="📱 DPI: "+aleatorio(450,700);
+
+document.getElementById("botao").innerHTML="⭕ Tamanho do botão: "+aleatorio(40,60)+"%";
+
+document.getElementById("precisao").innerHTML="⚡ Precisão estimada: "+aleatorio(90,100)+"%";
+
+}
+
+</script>
+
+</body>
+</html>
